@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Middle Street Coffee - Premium Coffee Shop">
+    <meta name="keywords" content="coffee, cafe, jakarta, espresso, kopi">
+    <title>Middle Street Coffee | Premium Coffee Shop</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container container">
+            <a href="#" class="logo">
+                <i class="fas fa-coffee"></i>
+                Middle Street Coffee
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda" class="nav-link">Beranda</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#galeri" class="nav-link">Galeri</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+                <li>
+                    <div class="cart-icon-wrapper" onclick="openModal('cartModal')">
+                        <i class="fas fa-shopping-cart nav-cart"></i>
+                        <span class="cart-badge" id="cartCount">0</span>
+                    </div>
+                </li>
+                <li>
+                    <a href="admin.html" class="nav-link" style="color: var(--accent-color);">
+                        <i class="fas fa-lock"></i> Admin
+                    </a>
+                </li>
+            </ul>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Middle Street Coffee</h1>
+            <p class="hero-subtitle">Tempat terbaik untuk menikmati kopi spesial dan suasana nyaman</p>
+            <a href="#menu" class="btn btn-primary">
+                <i class="fas fa-coffee"></i> Lihat Menu
+            </a>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#F8F9FA" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Menu Kopi Kami</h2>
+                <p class="section-subtitle">7 pilihan kopi spesial dengan cita rasa terbaik</p>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be rendered here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="galeri">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeri Cafe</h2>
+                <p class="section-subtitle">Suasana nyaman dan aesthetic untuk bersantai</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be rendered here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="kontak">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">
+                        <i class="fas fa-coffee"></i>
+                        Middle Street Coffee
+                    </h3>
+                    <p class="footer-desc">
+                        Menyajikan kopi berkualitas tinggi dengan suasana yang nyaman untuk bekerja, belajar, atau sekadar bersantai bersama teman.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">
+                        <i class="fas fa-clock"></i>
+                        Alamat & Jam Operasional
+                    </h3>
+                    <ul class="footer-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Jl. Middle Street No. 123, Jakarta Selatan</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Senin - Minggu: 08.00 - 22.00 WIB</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+62 812-3456-7890</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@middlestreetcoffee.com</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">
+                        <i class="fas fa-wallet"></i>
+                        Metode Pembayaran
+                    </h3>
+                    <div class="payment-methods">
+                        <div class="payment-item">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Tunai</span>
+                        </div>
+                        <div class="payment-item">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Kartu Kredit/Debit</span>
+                        </div>
+                        <div class="payment-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>E-Wallet (GoPay, OVO, Dana)</span>
+                        </div>
+                        <div class="payment-item">
+                            <i class="fas fa-qrcode"></i>
+                            <span>QRIS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Middle Street Coffee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-shopping-cart"></i> Keranjang Pesanan</h2>
+                <button class="modal-close" onclick="closeModal('cartModal')">&times;</button>
+            </div>
+            <div class="modal-body" id="cartItems">
+                <!-- Cart items will be rendered here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-totals">
+                    <div class="cart-total-row">
+                        <span>Subtotal:</span>
+                        <span id="cartSubtotal">Rp 0</span>
+                    </div>
+                    <div class="cart-total-row" id="cartDelivery">
+                        <span>Ongkos Kirim:</span>
+                        <span id="deliveryFeeDisplay">Rp 0</span>
+                    </div>
+                    <div class="cart-total-row final">
+                        <span>Total:</span>
+                        <span id="cartTotal">Rp 0</span>
+                    </div>
+                </div>
+                <button class="btn-checkout" id="btnProceedToCart" onclick="proceedToCheckout()">
+                    <i class="fas fa-arrow-right"></i> Lanjutkan ke Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h2><i class="fas fa-credit-card"></i> Checkout Pesanan</h2>
+                <button class="modal-close" onclick="closeModal('checkoutModal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <!-- Customer Info -->
+                <div class="checkout-section">
+                    <h3 class="section-subtitle"><i class="fas fa-user"></i> Data Pelanggan</h3>
+                    <div class="form-group">
+                        <label for="customerName">Nama Lengkap *</label>
+                        <input type="text" id="customerName" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">Nomor Telepon *</label>
+                        <input type="tel" id="customerPhone" placeholder="0812-3456-7890" required>
+                    </div>
+                </div>
+
+                <!-- Delivery Info -->
+                <div class="checkout-section delivery-section">
+                    <h3 class="section-subtitle"><i class="fas fa-shipping-fast"></i> Informasi Pengiriman</h3>
+                    <button type="button" class="btn-use-location" onclick="getCurrentLocation()">
+                        <i class="fas fa-location-crosshairs"></i> Gunakan Lokasi Saya
+                    </button>
+                    <div class="form-group">
+                        <label for="customerAddress">Alamat Lengkap</label>
+                        <textarea id="customerAddress" placeholder="Masukkan alamat pengiriman atau kosongkan untuk take away"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="deliveryNotes">Catatan Pengiriman</label>
+                        <textarea id="deliveryNotes" placeholder="Contoh: Rumah cat hijau, pagar hitam"></textarea>
+                    </div>
+                    
+                    <!-- Hidden inputs for coordinates -->
+                    <input type="hidden" id="customerLat" value="">
+                    <input type="hidden" id="customerLng" value="">
+                    
+                    <button type="button" class="btn-estimate" onclick="estimateDelivery()">
+                        <i class="fas fa-calculator"></i> Hitung Ongkos Kirim
+                    </button>
+                    
+                    <div id="deliveryEstimate" class="delivery-estimate" style="display: none;">
+                        <!-- Hasil estimasi akan muncul di sini -->
+                    </div>
+                    
+                    <p class="delivery-info">
+                        <i class="fas fa-info-circle"></i> Ongkir: Rp 3.000/km (Gratis untuk jarak < 1km)
+                    </p>
+                </div>
+
+                <!-- Payment Method -->
+                <div class="checkout-section payment-methods-section">
+                    <h3 class="section-subtitle"><i class="fas fa-wallet"></i> Metode Pembayaran</h3>
+                    <div class="payment-options">
+                        <div class="payment-option selected" id="payment-cod" onclick="selectPaymentMethod('cod')">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <div class="payment-option-content">
+                                <h4>Bayar di Tempat (COD)</h4>
+                                <p>Bayar saat pesanan diterima</p>
+                            </div>
+                        </div>
+                        <div class="payment-option" id="payment-qris" onclick="selectPaymentMethod('qris')">
+                            <i class="fas fa-qrcode"></i>
+                            <div class="payment-option-content">
+                                <h4>QRIS</h4>
+                                <p>Bayar dengan scan QR code (GoPay, OVO, Dana, dll)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QRIS Section -->
+                    <div id="qrisSection">
+                        <h4 class="qris-title">Scan QRIS untuk Pembayaran</h4>
+                        <div id="qrisCode" class="qris-content">
+                            <!-- QR Code akan digenerate di sini -->
+                        </div>
+                        <button id="qrisVerifyBtn" class="btn-checkout" style="display: none;" onclick="checkoutViaWhatsApp()">
+                            <i class="fab fa-whatsapp"></i> Konfirmasi via WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="checkout-section">
+                    <h3 class="section-subtitle"><i class="fas fa-receipt"></i> Ringkasan Pesanan</h3>
+                    <div class="cart-totals">
+                        <div class="cart-total-row">
+                            <span>Subtotal:</span>
+                            <span id="checkoutSubtotal">Rp 0</span>
+                        </div>
+                        <div class="cart-total-row">
+                            <span>Ongkos Kirim:</span>
+                            <span id="checkoutDelivery">Rp 0</span>
+                        </div>
+                        <div class="cart-total-row final">
+                            <span>Total:</span>
+                            <span id="checkoutTotal">Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <button class="btn-checkout" id="btnProceedCheckout" onclick="checkoutViaWhatsApp()" disabled>
+                    <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Detail Menu</h2>
+                <button class="modal-close" onclick="closeModal('quickViewModal')">&times;</button>
+            </div>
+            <div class="modal-body" id="quickViewContent">
+                <!-- Quick view content will be rendered here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close">&times;</button>
+        <img src="" alt="" id="lightboxImage">
+        <div class="lightbox-title" id="lightboxTitle"></div>
+    </div>
+
+    <!-- Notification Container -->
+    <div id="notificationContainer"></div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
